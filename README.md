@@ -1,3 +1,5 @@
+<img align="right" src="app/src/main/res/mipmap-xxxhdpi/ic_spatial_launcher.png" width="104" height="104" alt="圣诞回信的金星火漆信封">
+
 # 圣诞回信
 
 PICO-SpacePro MR《圣诞回信》把一扇下雪的窗户放在你熟悉的墙上。捏住金星装饰房间，转动微缩小屋寄信，或者坐下来，等火车穿过雪谷。
